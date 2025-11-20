@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_5_0.xsd"
+         version="5.0">
+
+    <display-name>VehicleServiceLog</display-name>
+
+    <!-- Add Service -->
+    <servlet>
+        <servlet-name>AddServiceServlet</servlet-name>
+        <servlet-class>com.vehicle.controller.AddServiceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddServiceServlet</servlet-name>
+        <url-pattern>/addService</url-pattern>
+    </servlet-mapping>
+
+    <!-- List Service -->
+    <servlet>
+        <servlet-name>ListServiceServlet</servlet-name>
+        <servlet-class>com.vehicle.controller.ListServiceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ListServiceServlet</servlet-name>
+        <url-pattern>/listService</url-pattern>
+    </servlet-mapping>
+
+    <!-- Edit Service -->
+    <servlet>
+        <servlet-name>EditServiceServlet</servlet-name>
+        <servlet-class>com.vehicle.controller.EditServiceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditServiceServlet</servlet-name>
+        <url-pattern>/editService</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Service -->
+    <servlet>
+        <servlet-name>DeleteServiceServlet</servlet-name>
+        <servlet-class>com.vehicle.controller.DeleteServiceServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteServiceServlet</servlet-name>
+        <url-pattern>/deleteService</url-pattern>
+    </servlet-mapping>
+
+    <!-- Default welcome page -->
+    <welcome-file-list>
+        <welcome-file>listService</welcome-file>
+    </welcome-file-list>
+</web-app>
